@@ -38,3 +38,10 @@ Streamlit Cloud가 push를 감지해 자동 재배포한다.
 4. 몇 분 뒤 `https://<이름>.streamlit.app` 링크가 생긴다. 모바일에서 그 링크로 열람.
 
 데이터는 잠긴 스냅샷이라 비밀키가 필요 없다(읽기 전용·공개 안전).
+
+## 토큰으로 자동 배포 (Hugging Face)
+```bash
+export HF_TOKEN=hf_xxx   # PowerShell: $env:HF_TOKEN="hf_xxx"
+python deploy_hf.py
+```
+살아있는 공개 주소가 출력된다: https://huggingface.co/spaces/<user>/ai-stock-dashboard
