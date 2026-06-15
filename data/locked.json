@@ -1,0 +1,218 @@
+{
+  "lock_date": "20260615",
+  "spec": "AI_stock_strategy_spec_v1 (2026-06-15 잠금)",
+  "momentum_asof_month": "2026-05-31",
+  "note": "clean-room: B_strict는 종목코드·날짜 미제공 + 제목 회사명 마스킹 AI 채점",
+  "A": [
+    {
+      "ticker": "047040",
+      "weight": 0.05,
+      "entry": 21850
+    },
+    {
+      "ticker": "402340",
+      "weight": 0.05,
+      "entry": 1358000
+    },
+    {
+      "ticker": "009150",
+      "weight": 0.05,
+      "entry": 1714000
+    },
+    {
+      "ticker": "298040",
+      "weight": 0.05,
+      "entry": 3376000
+    },
+    {
+      "ticker": "000660",
+      "weight": 0.05,
+      "entry": 2150000
+    },
+    {
+      "ticker": "010120",
+      "weight": 0.05,
+      "entry": 222500
+    },
+    {
+      "ticker": "010060",
+      "weight": 0.05,
+      "entry": 300000
+    },
+    {
+      "ticker": "042700",
+      "weight": 0.05,
+      "entry": 361000
+    },
+    {
+      "ticker": "001440",
+      "weight": 0.05,
+      "entry": 37850
+    },
+    {
+      "ticker": "006800",
+      "weight": 0.05,
+      "entry": 52300
+    },
+    {
+      "ticker": "006400",
+      "weight": 0.05,
+      "entry": 539000
+    },
+    {
+      "ticker": "000990",
+      "weight": 0.05,
+      "entry": 174300
+    },
+    {
+      "ticker": "062040",
+      "weight": 0.05,
+      "entry": 231500
+    },
+    {
+      "ticker": "011070",
+      "weight": 0.05,
+      "entry": 1036000
+    },
+    {
+      "ticker": "005930",
+      "weight": 0.05,
+      "entry": 322500
+    },
+    {
+      "ticker": "007660",
+      "weight": 0.05,
+      "entry": 122400
+    },
+    {
+      "ticker": "278470",
+      "weight": 0.05,
+      "entry": 394000
+    },
+    {
+      "ticker": "066970",
+      "weight": 0.05,
+      "entry": 134000
+    },
+    {
+      "ticker": "267260",
+      "weight": 0.05,
+      "entry": 1130000
+    },
+    {
+      "ticker": "000150",
+      "weight": 0.05,
+      "entry": 1896000
+    }
+  ],
+  "B_strict": [
+    {
+      "ticker": "047040",
+      "weight": 0.05,
+      "entry": 21850
+    },
+    {
+      "ticker": "402340",
+      "weight": 0.05,
+      "entry": 1358000
+    },
+    {
+      "ticker": "009150",
+      "weight": 0.05,
+      "entry": 1714000
+    },
+    {
+      "ticker": "298040",
+      "weight": 0.05,
+      "entry": 3376000
+    },
+    {
+      "ticker": "000660",
+      "weight": 0.05,
+      "entry": 2150000
+    },
+    {
+      "ticker": "010120",
+      "weight": 0.05,
+      "entry": 222500
+    },
+    {
+      "ticker": "010060",
+      "weight": 0.05,
+      "entry": 300000
+    },
+    {
+      "ticker": "042700",
+      "weight": 0.05,
+      "entry": 361000
+    },
+    {
+      "ticker": "001440",
+      "weight": 0.05,
+      "entry": 37850
+    },
+    {
+      "ticker": "006800",
+      "weight": 0.05,
+      "entry": 52300
+    },
+    {
+      "ticker": "006400",
+      "weight": 0.05,
+      "entry": 539000
+    },
+    {
+      "ticker": "000990",
+      "weight": 0.05,
+      "entry": 174300
+    },
+    {
+      "ticker": "062040",
+      "weight": 0.05,
+      "entry": 231500
+    },
+    {
+      "ticker": "011070",
+      "weight": 0.05,
+      "entry": 1036000
+    },
+    {
+      "ticker": "005930",
+      "weight": 0.05,
+      "entry": 322500
+    },
+    {
+      "ticker": "007660",
+      "weight": 0.05,
+      "entry": 122400
+    },
+    {
+      "ticker": "278470",
+      "weight": 0.05,
+      "entry": 394000
+    },
+    {
+      "ticker": "066970",
+      "weight": 0.05,
+      "entry": 134000
+    },
+    {
+      "ticker": "267260",
+      "weight": 0.05,
+      "entry": 1130000
+    },
+    {
+      "ticker": "000150",
+      "weight": 0.05,
+      "entry": 1896000
+    }
+  ],
+  "benchmark": [
+    {
+      "ticker": "069500",
+      "weight": 1.0,
+      "entry": 129270
+    }
+  ],
+  "B_excluded": []
+}
